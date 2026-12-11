@@ -1,0 +1,1 @@
+{"commit_id": 20, "timestamp_utc": "2026-12-11T20:06:17.789028+00:00", "operation": "STATUS_DRIFT", "doc_id": "RFC7997", "old_status": "INFORMATIONAL", "new_status": "INFORMATIONAL", "obsoleted_by": ["RFC10107"], "content_hash": "03ed0dce827a64219f4fc888fe6bcf5f020ebbf42018bca99b5a161ff03aa815"}
